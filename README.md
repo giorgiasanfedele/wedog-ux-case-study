@@ -11,6 +11,6 @@ Definire un'esperienza utente intuitiva per mettere in comunicazione cittadini, 
 * **UI Design & Prototipazione:** realizzazione dei mockup e del prototipo ad alta fedeltà in **Figma**.
 
 ## Esplora il progetto
-* **[Apri il prototipo interattivo su Figma](https://www.figma.com/design/1XnZZYlvAm5v5BYEWnFn9I/WEDOG?node-id=0-1&t=4f0Cl3cw7jsx1QRZ-1)**
+* **[Apri il prototipo su Figma](https://www.figma.com/design/1XnZZYlvAm5v5BYEWnFn9I/WEDOG?node-id=0-1&t=4f0Cl3cw7jsx1QRZ-1)**
 * **[Scarica il PDF completo della tesi](./TESIDILAUREA-SanfedeleGiorgia.pdf)**
 * **[Guarda le slide di presentazione](./WEDOG.pdf)**
